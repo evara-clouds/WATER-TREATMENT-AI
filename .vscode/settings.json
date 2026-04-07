@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreterPath": "/home/evara-clouds/water-treatment-ai/venv/bin/python3",
+    "python.analysis.extraPaths": [
+        "/home/evara-clouds/water-treatment-ai/venv/lib64/python3.14/site-packages"
+    ]
+}
